@@ -87,7 +87,7 @@ app.post('/v1/chat/completions', async (req, res) => {
       },
       data: body,
       responseType: isStreaming ? 'stream' : 'json',
-      timeout: 180000,
+      timeout: 300000,
       validateStatus: () => true
     });
 
